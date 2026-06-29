@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3f0059/chant/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 昕天論昕天論若使天裏地如卵含雞地何所倚立而自安固若有四維柱石則天之運轉將以相官使無四維因水勢以浮則非立性也若天經行於水中則日月星辰之行將不得其性是以兩地之說下地則上地之根也天行乎兩地之間矣地形立於下天象運乎上人為靈蟲形最似天今人頤前多臨胸而項不能覆背近取諸身故知天之體南低入地北則偏高又冬至極低而天運近南故曰去人遠而斗去人近北天氣至故冰寒也夏至極起而天運近北故斗去人遠而日去人近南天氣至故蒸熱也極之立時日所行地中淺故夜短天去地高故晝長也極之低時日所行地中深故夜長天去地下淺故晝短也然則天寒依於渾夏俯於蓋也太平御覽卷二
+  hash: sha256:06ced1e1225f0904b7daebc9846c0f0d490aeeca618bed26925641b313aac24a
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR3f0059_CHANT_001-1a.1-h}
+metadata:
+  title: 昕天論一卷
+  edition:
+    short: chant
+  source:
+    repository: tls-texts
+    path: data/tls/KR3f0059.xml
+hash: sha256:719649bb217f914a4d78834407bedfce7ccbafa91bb8eed34211f6d9bdb87137

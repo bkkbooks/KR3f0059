@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR3f0059/v1
+canonical_location: https://kanripo.org/bkk/KR3f0059/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 昕天論一卷
+  identifiers:
+    krp: KR3f0059
+  tags:
+    kr-categories: KR3f
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR3f0059.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - seq: 1
+    filename: KR3f0059_001.yaml
+    hash: sha256:719649bb217f914a4d78834407bedfce7ccbafa91bb8eed34211f6d9bdb87137
+  markers:
+  - seq: 1
+    role: markers
+    filename: assets/KR3f0059_001.markers.yaml
+    hash: sha256:430beffc812ec92f91dd352a15741049140939b2bf86bc91fb6d596bb16cb02e
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR3f0059_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 258
+  label: 昕天論
+  type: section
+  level: 1
+hash: sha256:b0d9f5217efecb0b83f2a7d63542138c63bb3ba3f06964a9d42777f4149c7856
