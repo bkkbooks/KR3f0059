@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3f0059/v1
 canonical_location: https://kanripo.org/bkk/KR3f0059/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 昕天論一卷
   identifiers:
@@ -17,14 +17,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - seq: 1
-    filename: KR3f0059_001.yaml
-    hash: sha256:719649bb217f914a4d78834407bedfce7ccbafa91bb8eed34211f6d9bdb87137
+  - {seq: 1, filename: KR3f0059_001.yaml, hash: 'sha256:43aecf947e6c990d619d6f314067746636d62b8c9937c50a02544264aa11f16f'}
   markers:
-  - seq: 1
-    role: markers
-    filename: assets/KR3f0059_001.markers.yaml
-    hash: sha256:430beffc812ec92f91dd352a15741049140939b2bf86bc91fb6d596bb16cb02e
+  - {seq: 1, role: markers, filename: assets/KR3f0059_001.markers.yaml, hash: 'sha256:988447eeecaf21ef05465960456cda0a1251f5293bf1b7aa30ee0aae88e6694f'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,4 +31,7 @@ table_of_contents:
   label: 昕天論
   type: section
   level: 1
-hash: sha256:b0d9f5217efecb0b83f2a7d63542138c63bb3ba3f06964a9d42777f4149c7856
+hash: sha256:8ffafb3fa91db8c9178aa6e964b756a091333ba7c8fc0e27b5145e10ed23fd1d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
